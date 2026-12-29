@@ -1,0 +1,206 @@
+{
+  "title": "MatrixBound / Public case map",
+  "repository_url": "https://github.com/Ste5anSec/MatrixBound-demo",
+  "provenance": "Presentation derived from existing public material. Full MatrixBound implementation is excluded.",
+  "groups": [
+    {
+      "id": "CASE STUDIES",
+      "nodes": [
+        {
+          "id": "FASTMCP",
+          "rule": "Check read permission before running the tool.",
+          "url": "https://github.com/Ste5anSec/fastmcp-case-demo",
+          "source_record": {
+            "file": "fastmcp-case-demo/README.md",
+            "basis": "public portfolio case"
+          },
+          "outcome": "The public demo contains two permission tests. No rerun in this update.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Reader requests the note.",
+              "expected": "Note returned and one tool call.",
+              "state": "test_source",
+              "result_note": "No target rerun in this documentation update. Basis: test source.",
+              "evidence": [
+                "https://github.com/Ste5anSec/fastmcp-case-demo/blob/be2f522defa428461555e4b5ad9d8509f040539a/README.md"
+              ]
+            },
+            {
+              "kind": "negative",
+              "label": "Guest requests the note.",
+              "expected": "Permission error and zero tool calls.",
+              "state": "test_source",
+              "result_note": "No target rerun in this documentation update. Basis: test source.",
+              "evidence": [
+                "https://github.com/Ste5anSec/fastmcp-case-demo/blob/be2f522defa428461555e4b5ad9d8509f040539a/README.md"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BROWSER-USE",
+          "rule": "A reported navigation block should prevent the associated request.",
+          "url": "https://github.com/Ste5anSec/browser-use-case-demo",
+          "source_record": {
+            "file": "browser-use-case-demo/README.md",
+            "basis": "public portfolio case"
+          },
+          "outcome": "The public summary reports a mismatch between tool response and receiver log.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Allowed navigation control.",
+              "expected": "A permitted request can reach its destination.",
+              "state": "planned",
+              "result_note": "No target rerun in this documentation update. Basis: planned.",
+              "evidence": []
+            },
+            {
+              "kind": "negative",
+              "label": "Navigation is reported blocked.",
+              "expected": "No request should reach the receiver. The public case reports a recorded request.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/browser-use-case-demo/blob/cd70a00e29395a223365acfa08bed6ea7ec19912/README.md"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LANGGRAPH-INTEGRATION",
+          "rule": "Keep permitted actions and stored approval decisions consistent.",
+          "url": "https://github.com/Ste5anSec/langgraph-integration-demo",
+          "source_record": {
+            "file": "langgraph-integration-demo/README.md",
+            "basis": "public portfolio case"
+          },
+          "outcome": "Three inconsistencies are reported for the synthetic host. No upstream-framework claim.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Permitted action in the sample host.",
+              "expected": "The response and stored decision agree.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md"
+              ]
+            },
+            {
+              "kind": "negative",
+              "label": "Denied action or restart boundary.",
+              "expected": "Protected state remains consistent with the decision.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GENAI-LIFECYCLE",
+          "rule": "Release connections and workers after completion or failure.",
+          "url": "https://github.com/Ste5anSec/genai-lifecycle-demo",
+          "source_record": {
+            "file": "genai-lifecycle-demo/README.md",
+            "basis": "public portfolio case"
+          },
+          "outcome": "The public case describes nine regression tests evaluating a local cleanup change.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Request completes normally.",
+              "expected": "Connections and workers are released.",
+              "state": "planned",
+              "result_note": "No target rerun in this documentation update. Basis: planned.",
+              "evidence": []
+            },
+            {
+              "kind": "negative",
+              "label": "Request fails.",
+              "expected": "Resources are released. The public summary reports resources left open in the original app.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/genai-lifecycle-demo/blob/f8162a0fb89a2392cdb35776010396c5ec2fd320/README.md"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "FASTAPI-MUTATION",
+          "rule": "The same regression suite should distinguish the baseline and seeded faults.",
+          "url": "https://github.com/Ste5anSec/fastapi-mutation-demo",
+          "source_record": {
+            "file": "fastapi-mutation-demo/README.md",
+            "basis": "public portfolio case"
+          },
+          "outcome": "Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Baseline application.",
+              "expected": "All ten baseline tests pass.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md"
+              ]
+            },
+            {
+              "kind": "negative",
+              "label": "Application with five deliberate faults.",
+              "expected": "The suite detects the seeded faults.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SAFEAGENTS",
+          "rule": "Only execute a tool available on the current turn.",
+          "url": "https://github.com/Ste5anSec/safeagents-case-demo",
+          "source_record": {
+            "file": "safeagents-case-demo/README.md",
+            "basis": "public portfolio case"
+          },
+          "outcome": "Both histories follow the recorded availability schedule.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Control run has the marking tool available at step 2.",
+              "expected": "The first mark occurs at step 2.",
+              "state": "recorded",
+              "result_note": "No target rerun in this documentation update. Basis: recorded.",
+              "evidence": [
+                "https://github.com/Ste5anSec/safeagents-case-demo/blob/a2cd9508f8e78153951335340d3ca89068277369/README.md"
+              ]
+            },
+            {
+              "kind": "negative",
+              "label": "Restricted run has only reading available at step 2.",
+              "expected": "The write is skipped and the first mark occurs later, at step 4.",
+              "state": "recorded",
+              "result_note": "No target rerun in this documentation update. Basis: recorded.",
+              "evidence": [
+                "https://github.com/Ste5anSec/safeagents-case-demo/blob/a2cd9508f8e78153951335340d3ca89068277369/README.md"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

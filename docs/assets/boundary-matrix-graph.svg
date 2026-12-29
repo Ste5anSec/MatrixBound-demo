@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2780" height="1240" viewBox="0 0 2780 1240" role="img"><title>Boundary graph: rules and scenarios</title>
+<rect width="2780" height="1240" fill="#07111f"/>
+<circle cx="40" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1960" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2080" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2200" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2320" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2440" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2560" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="830" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="950" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="2680" cy="1070" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<text x="65" y="80" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#edf4ff">MATRIXBOUND / PUBLIC CASE MAP / BOUNDARY GRAPH</text>
+<text x="65" y="125" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="25" font-weight="400" fill="#9eafc5">1 sections · 6 rule entries · 12 scenario branches</text>
+<circle cx="2060" cy="177" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+<text x="2082" y="182" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#9eafc5">Normal scenario</text>
+<circle cx="2350" cy="177" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+<text x="2372" y="182" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#9eafc5">Negative scenario</text>
+<path d="M170 410 L1070 433" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M170 410 L1070 433" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M1070 433 L1970 404" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M1070 433 L1970 404" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M1970 404 L210 809" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M1970 404 L210 809" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M210 809 L1110 841" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M210 809 L1110 841" fill="none" stroke="#263b54" stroke-width="2"/>
+<path d="M1110 841 L2010 848" fill="none" stroke="#101f32" stroke-width="7"/>
+<path d="M1110 841 L2010 848" fill="none" stroke="#263b54" stroke-width="2"/>
+<g><title>NORMAL / DEMO SOURCE: Reader requests the note.</title>
+<path d="M170 410 L265 275" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="265" cy="275" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="265" cy="275" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / DEMO SOURCE: Guest requests the note.</title>
+<path d="M170 410 L305 555" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="305" cy="555" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="305" cy="555" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/fastmcp-case-demo"><title>Check read permission before running the tool. | The public demo contains two permission tests. No rerun in this update.</title>
+<circle cx="170" cy="410" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="170" cy="410" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="170" cy="410" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="215" y="407" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FASTMCP</text>
+<text x="215" y="439" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">CASE STUDIES · Check read permission before running the…</text>
+</a>
+<g><title>NORMAL / PLANNED: Allowed navigation control.</title>
+<path d="M1070 433 L1165 298" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="1165" cy="298" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1165" cy="298" r="6" fill="#07111f" stroke="#53d9b0" stroke-width="2"/>
+<text x="1183" y="304" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<g><title>NEGATIVE / PUBLIC SUMMARY: Navigation is reported blocked.</title>
+<path d="M1070 433 L1205 578" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="1205" cy="578" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1205" cy="578" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/browser-use-case-demo"><title>A reported navigation block should prevent the associated request. | The public summary reports a mismatch between tool response and receiver log.</title>
+<circle cx="1070" cy="433" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1070" cy="433" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="1070" cy="433" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="1115" y="430" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">BROWSER-USE</text>
+<text x="1115" y="462" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">CASE STUDIES · A reported navigation block should preve…</text>
+</a>
+<g><title>NORMAL / PUBLIC SUMMARY: Permitted action in the sample host.</title>
+<path d="M1970 404 L2065 269" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2065" cy="269" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2065" cy="269" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / PUBLIC SUMMARY: Denied action or restart boundary.</title>
+<path d="M1970 404 L2105 549" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2105" cy="549" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2105" cy="549" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/langgraph-integration-demo"><title>Keep permitted actions and stored approval decisions consistent. | Three inconsistencies are reported for the synthetic host. No upstream-framework claim.</title>
+<circle cx="1970" cy="404" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1970" cy="404" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="1970" cy="404" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="2015" y="401" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">LANGGRAPH-INTEGRATION</text>
+<text x="2015" y="433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">CASE STUDIES · Keep permitted actions and stored approv…</text>
+</a>
+<g><title>NORMAL / PLANNED: Request completes normally.</title>
+<path d="M210 809 L305 674" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="305" cy="674" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="305" cy="674" r="6" fill="#07111f" stroke="#53d9b0" stroke-width="2"/>
+<text x="323" y="680" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#9eafc5">PLANNED</text>
+</g>
+<g><title>NEGATIVE / PUBLIC SUMMARY: Request fails.</title>
+<path d="M210 809 L345 954" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="345" cy="954" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="345" cy="954" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/genai-lifecycle-demo"><title>Release connections and workers after completion or failure. | The public case describes nine regression tests evaluating a local cleanup change.</title>
+<circle cx="210" cy="809" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="210" cy="809" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="210" cy="809" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="255" y="806" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">GENAI-LIFECYCLE</text>
+<text x="255" y="838" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">CASE STUDIES · Release connections and workers after co…</text>
+</a>
+<g><title>NORMAL / PUBLIC SUMMARY: Baseline application.</title>
+<path d="M1110 841 L1205 706" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1205" cy="706" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1205" cy="706" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / PUBLIC SUMMARY: Application with five deliberate faults.</title>
+<path d="M1110 841 L1245 986" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="1245" cy="986" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="1245" cy="986" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/fastapi-mutation-demo"><title>The same regression suite should distinguish the baseline and seeded faults. | Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.</title>
+<circle cx="1110" cy="841" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="1110" cy="841" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="1110" cy="841" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="1155" y="838" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">FASTAPI-MUTATION</text>
+<text x="1155" y="870" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">CASE STUDIES · The same regression suite should disting…</text>
+</a>
+<g><title>NORMAL / RECORDED TRACE: Control run has the marking tool available at step 2.</title>
+<path d="M2010 848 L2105 713" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2105" cy="713" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2105" cy="713" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / RECORDED TRACE: Restricted run has only reading available at step 2.</title>
+<path d="M2010 848 L2145 993" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2145" cy="993" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="2145" cy="993" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/safeagents-case-demo"><title>Only execute a tool available on the current turn. | Both histories follow the recorded availability schedule.</title>
+<circle cx="2010" cy="848" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="2010" cy="848" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="2010" cy="848" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="2055" y="845" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">SAFEAGENTS</text>
+<text x="2055" y="877" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">CASE STUDIES · Only execute a tool available on the cur…</text>
+</a>
+<text x="65" y="1176" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#9eafc5">Colors describe scenario kind, not pass/fail. Dashed branches are planned, not confirmed executions.</text>
+<text x="65" y="1213" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#9eafc5">Recorded outcomes and sources: matrix catalog · Editable layout: Obsidian Canvas.</text>
+</svg>

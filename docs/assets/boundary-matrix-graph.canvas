@@ -1,0 +1,367 @@
+{
+  "nodes": [
+    {
+      "id": "ba29297b6c4f8486",
+      "type": "text",
+      "x": 0,
+      "y": -230,
+      "width": 1700,
+      "height": 170,
+      "text": "# MatrixBound / Public case map / Boundary graph\n\nGreen: normal · Pink: negative · Color is not pass/fail.\nPLANNED: execution unconfirmed. Lines show catalog membership.\nOpen GRAPH.md for the picture; select a scenario to read its source and result."
+    },
+    {
+      "id": "24fc02883ad8aec4",
+      "type": "text",
+      "x": 135,
+      "y": 611,
+      "width": 390,
+      "height": 150,
+      "text": "## FASTMCP\nCASE STUDIES\n\nCheck read permission before running the tool.\n\n[Source](https://github.com/Ste5anSec/fastmcp-case-demo)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "c9bd491c2a6d7b51",
+      "type": "text",
+      "x": 600,
+      "y": 436,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · DEMO SOURCE**\n\nReader requests the note.\n\nExpected: Note returned and one tool call.\n\nResult: No target rerun in this documentation update. Basis: test source.\n\nRule outcome: The public demo contains two permission tests. No rerun in this update.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/fastmcp-case-demo/blob/be2f522defa428461555e4b5ad9d8509f040539a/README.md)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "8f378e0414102008",
+      "type": "text",
+      "x": 600,
+      "y": 836,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · DEMO SOURCE**\n\nGuest requests the note.\n\nExpected: Permission error and zero tool calls.\n\nResult: No target rerun in this documentation update. Basis: test source.\n\nRule outcome: The public demo contains two permission tests. No rerun in this update.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/fastmcp-case-demo/blob/be2f522defa428461555e4b5ad9d8509f040539a/README.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "6c9d27eba5e0ef32",
+      "type": "text",
+      "x": 1035,
+      "y": 648,
+      "width": 390,
+      "height": 150,
+      "text": "## BROWSER-USE\nCASE STUDIES\n\nA reported navigation block should prevent the associated request.\n\n[Source](https://github.com/Ste5anSec/browser-use-case-demo)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "fdd865a96f2b5c40",
+      "type": "text",
+      "x": 1500,
+      "y": 473,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nAllowed navigation control.\n\nExpected: A permitted request can reach its destination.\n\nResult: No target rerun in this documentation update. Basis: planned.\n\nRule outcome: The public summary reports a mismatch between tool response and receiver log.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "68f690b2bc690ac7",
+      "type": "text",
+      "x": 1500,
+      "y": 873,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nNavigation is reported blocked.\n\nExpected: No request should reach the receiver. The public case reports a recorded request.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: The public summary reports a mismatch between tool response and receiver log.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/browser-use-case-demo/blob/cd70a00e29395a223365acfa08bed6ea7ec19912/README.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "00b0f2f1afec783d",
+      "type": "text",
+      "x": 1935,
+      "y": 601,
+      "width": 390,
+      "height": 150,
+      "text": "## LANGGRAPH-INTEGRATION\nCASE STUDIES\n\nKeep permitted actions and stored approval decisions consistent.\n\n[Source](https://github.com/Ste5anSec/langgraph-integration-demo)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "c36b39385a38f7af",
+      "type": "text",
+      "x": 2400,
+      "y": 426,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PUBLIC SUMMARY**\n\nPermitted action in the sample host.\n\nExpected: The response and stored decision agree.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Three inconsistencies are reported for the synthetic host. No upstream-framework claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "33d323b687f59d54",
+      "type": "text",
+      "x": 2400,
+      "y": 826,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nDenied action or restart boundary.\n\nExpected: Protected state remains consistent with the decision.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Three inconsistencies are reported for the synthetic host. No upstream-framework claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "8f55099a122383b4",
+      "type": "text",
+      "x": 175,
+      "y": 1249,
+      "width": 390,
+      "height": 150,
+      "text": "## GENAI-LIFECYCLE\nCASE STUDIES\n\nRelease connections and workers after completion or failure.\n\n[Source](https://github.com/Ste5anSec/genai-lifecycle-demo)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "1bbba5b02965cd24",
+      "type": "text",
+      "x": 640,
+      "y": 1074,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nRequest completes normally.\n\nExpected: Connections and workers are released.\n\nResult: No target rerun in this documentation update. Basis: planned.\n\nRule outcome: The public case describes nine regression tests evaluating a local cleanup change.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "a8f701326f42ed2d",
+      "type": "text",
+      "x": 640,
+      "y": 1474,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nRequest fails.\n\nExpected: Resources are released. The public summary reports resources left open in the original app.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: The public case describes nine regression tests evaluating a local cleanup change.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/genai-lifecycle-demo/blob/f8162a0fb89a2392cdb35776010396c5ec2fd320/README.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "4ec5ba4bb1ce0843",
+      "type": "text",
+      "x": 1075,
+      "y": 1301,
+      "width": 390,
+      "height": 150,
+      "text": "## FASTAPI-MUTATION\nCASE STUDIES\n\nThe same regression suite should distinguish the baseline and seeded faults.\n\n[Source](https://github.com/Ste5anSec/fastapi-mutation-demo)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "b3404efc3970f301",
+      "type": "text",
+      "x": 1540,
+      "y": 1126,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PUBLIC SUMMARY**\n\nBaseline application.\n\nExpected: All ten baseline tests pass.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "b35aafce84c9d82e",
+      "type": "text",
+      "x": 1540,
+      "y": 1526,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nApplication with five deliberate faults.\n\nExpected: The suite detects the seeded faults.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "cda8cad0d38c23f1",
+      "type": "text",
+      "x": 1975,
+      "y": 1312,
+      "width": 390,
+      "height": 150,
+      "text": "## SAFEAGENTS\nCASE STUDIES\n\nOnly execute a tool available on the current turn.\n\n[Source](https://github.com/Ste5anSec/safeagents-case-demo)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "34f55a626bf43cd4",
+      "type": "text",
+      "x": 2440,
+      "y": 1137,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED TRACE**\n\nControl run has the marking tool available at step 2.\n\nExpected: The first mark occurs at step 2.\n\nResult: No target rerun in this documentation update. Basis: recorded.\n\nRule outcome: Both histories follow the recorded availability schedule.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/safeagents-case-demo/blob/a2cd9508f8e78153951335340d3ca89068277369/README.md)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "37a138fc173deb88",
+      "type": "text",
+      "x": 2440,
+      "y": 1537,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · RECORDED TRACE**\n\nRestricted run has only reading available at step 2.\n\nExpected: The write is skipped and the first mark occurs later, at step 4.\n\nResult: No target rerun in this documentation update. Basis: recorded.\n\nRule outcome: Both histories follow the recorded availability schedule.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/safeagents-case-demo/blob/a2cd9508f8e78153951335340d3ca89068277369/README.md)",
+      "color": "#ef83ae"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9e2a82ae6e7cba52",
+      "fromNode": "24fc02883ad8aec4",
+      "fromSide": "right",
+      "toNode": "c9bd491c2a6d7b51",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "DEMO SOURCE"
+    },
+    {
+      "id": "16ebafecf5beebee",
+      "fromNode": "24fc02883ad8aec4",
+      "fromSide": "right",
+      "toNode": "8f378e0414102008",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "DEMO SOURCE"
+    },
+    {
+      "id": "786ddd4b505febe7",
+      "fromNode": "24fc02883ad8aec4",
+      "toNode": "6c9d27eba5e0ef32",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
+    },
+    {
+      "id": "e5fab6e233c6c6b4",
+      "fromNode": "6c9d27eba5e0ef32",
+      "fromSide": "right",
+      "toNode": "fdd865a96f2b5c40",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PLANNED"
+    },
+    {
+      "id": "be81c144907c2db3",
+      "fromNode": "6c9d27eba5e0ef32",
+      "fromSide": "right",
+      "toNode": "68f690b2bc690ac7",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "6018614f2762ccd6",
+      "fromNode": "6c9d27eba5e0ef32",
+      "toNode": "00b0f2f1afec783d",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
+    },
+    {
+      "id": "3cfc050ad0053d6a",
+      "fromNode": "00b0f2f1afec783d",
+      "fromSide": "right",
+      "toNode": "c36b39385a38f7af",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "b5809bc5ebf0eea4",
+      "fromNode": "00b0f2f1afec783d",
+      "fromSide": "right",
+      "toNode": "33d323b687f59d54",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "bc74c9bb6e6b2601",
+      "fromNode": "00b0f2f1afec783d",
+      "toNode": "8f55099a122383b4",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
+    },
+    {
+      "id": "021effef22c575ac",
+      "fromNode": "8f55099a122383b4",
+      "fromSide": "right",
+      "toNode": "1bbba5b02965cd24",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PLANNED"
+    },
+    {
+      "id": "76869be1059f5833",
+      "fromNode": "8f55099a122383b4",
+      "fromSide": "right",
+      "toNode": "a8f701326f42ed2d",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "5a448f0530505ddb",
+      "fromNode": "8f55099a122383b4",
+      "toNode": "4ec5ba4bb1ce0843",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
+    },
+    {
+      "id": "4301301896bbdf62",
+      "fromNode": "4ec5ba4bb1ce0843",
+      "fromSide": "right",
+      "toNode": "b3404efc3970f301",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "c9c80f2caf5a10a3",
+      "fromNode": "4ec5ba4bb1ce0843",
+      "fromSide": "right",
+      "toNode": "b35aafce84c9d82e",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "381cf1321110e1d9",
+      "fromNode": "4ec5ba4bb1ce0843",
+      "toNode": "cda8cad0d38c23f1",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
+    },
+    {
+      "id": "a67e579b2ec0ef96",
+      "fromNode": "cda8cad0d38c23f1",
+      "fromSide": "right",
+      "toNode": "34f55a626bf43cd4",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "RECORDED TRACE"
+    },
+    {
+      "id": "689cc6136cdd3281",
+      "fromNode": "cda8cad0d38c23f1",
+      "fromSide": "right",
+      "toNode": "37a138fc173deb88",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "RECORDED TRACE"
+    }
+  ]
+}
